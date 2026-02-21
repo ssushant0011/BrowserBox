@@ -125,7 +125,7 @@
     "@types/terminal-kit": "^2.5.7",
     "@types/ws": "latest",
     "@vertx/core": "latest",
-    "eslint": "^9.25.1",
+    "eslint": "^10.0.1",
     "globals": "^16.0.0",
     "whatwg-fetch": "^3.6.20"
   }
